@@ -2,337 +2,358 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lari Voltolini — Remoção a laser e Regeneração de Sobrancelhas em Blumenau</title>
 <meta name="description" content="Especialista em recuperação de sobrancelhas em Blumenau. Remoção de micropigmentação a laser e regeneração dos fios com o método LaviBrows®. Agende sua avaliação.">
+<meta name="theme-color" content="#1E1612">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Lari Voltolini — Remoção a laser &amp; Regeneração de Sobrancelhas">
 <meta property="og:description" content="Menos pigmento. Mais fios naturais. Agende sua avaliação em Blumenau.">
-<meta property="og:image" content="img/lari-retrato.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141210'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3ELV%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="img/hero.webp">
+<meta property="og:image" content="https://lari-voltolini-lp.vercel.app/img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#fff}
-*{box-sizing:border-box}
-a{color:#141210}a:hover{color:#7A5A44}
-.hero-bg{background:url(img/hero.webp) 70% 20%/cover no-repeat}
-.brow-bg{background:url(img/sobrancelha-luz.webp) center/cover no-repeat}
-.eyes-bg{background:url(img/olhar.webp) center 30%/cover no-repeat}
-.serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0}
-.field{width:100%;height:52px;border:1px solid #D9CFC6;border-radius:10px;padding:0 16px;font:400 16px Inter,sans-serif;color:#141210;background:#fff}
-.field:focus{outline:2px solid #7A5A44;outline-offset:1px}
-details summary{list-style:none;cursor:pointer}
-details summary::-webkit-details-marker{display:none}
-details[open] .plus{transform:rotate(45deg)}
-</style>
-<style>
-html{scroll-behavior:smooth}
-img{max-width:100%}
-@media (max-width:760px){
-  header.hero-bg{min-height:720px!important;background-position:72% 20%!important}
-  header nav > div{display:none!important}
-  #metodo img,#resultados > img,#servicos > img{height:420px!important}
-}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width: 641px)">
+<link rel="preload" as="image" href="img/hero-mobile.webp" media="(max-width: 640px)">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #141210; background: #fff; width: 100%; overflow: hidden">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Biblioteca de ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-brow" viewBox="0 0 64 44"><path d="M6.6 33.1Q4.1 30.1 1.2 29.0M7.7 32.5Q5.1 29.1 2.0 27.7M7.9 31.3Q5.3 27.6 2.2 25.8M9.5 31.2Q6.9 27.1 3.8 25.0M9.7 30.0Q7.3 25.5 4.2 23.1M10.8 29.6Q8.5 24.8 5.5 22.0M12.0 29.5Q10.0 24.3 7.1 21.1M12.2 28.2Q10.4 22.7 7.8 19.3M13.7 28.5Q12.3 22.6 9.8 18.9M14.0 27.2Q12.9 21.2 10.7 17.2M15.4 27.4Q14.7 21.2 12.8 17.0M16.2 27.0Q15.9 20.5 14.4 16.1M16.6 25.8Q16.8 19.2 15.6 14.7M17.0 24.5Q17.7 17.8 16.9 13.2M18.7 25.6Q20.0 19.0 19.5 14.3M19.5 25.0Q21.3 18.4 21.2 13.7M20.0 23.7Q22.3 17.2 22.6 12.5M20.6 22.5Q23.4 16.2 24.2 11.6M21.9 23.0Q25.2 16.9 26.4 12.5M23.1 23.1Q26.8 17.3 28.3 13.0M23.7 21.4Q27.8 15.9 29.6 11.8M25.3 23.3Q29.8 18.2 31.9 14.4M25.9 21.1Q30.7 16.3 33.1 12.8M27.2 22.1Q32.3 17.8 34.9 14.6M28.4 22.2Q33.7 18.3 36.4 15.4M29.5 22.0Q34.9 18.5 37.8 15.9M30.6 21.3Q36.1 18.3 39.0 16.0M31.8 20.0Q37.3 17.5 40.2 15.5M33.1 21.1Q38.6 19.0 41.5 17.3M34.3 20.1Q39.7 18.4 42.6 17.0M35.6 19.9Q40.9 18.5 43.6 17.4M37.0 20.2Q42.1 19.2 44.6 18.3M38.3 19.8Q43.2 19.1 45.6 18.4M39.7 20.2Q44.3 19.9 46.4 19.4M41.2 20.0Q45.4 19.9 47.2 19.6M42.7 19.7Q46.5 19.7 48.0 19.6M44.3 19.1Q47.4 19.3 48.3 19.2M45.8 19.4Q48.9 19.7 49.8 19.7M47.3 19.8Q50.4 20.1 51.3 20.2M48.9 20.0Q52.0 20.4 52.9 20.4M50.5 20.4Q53.6 20.9 54.5 20.9M52.1 20.8Q55.1 21.3 56.0 21.4M53.8 21.0Q56.8 21.6 57.7 21.7M55.4 21.5Q58.5 22.1 59.4 22.2M57.1 22.2Q60.1 22.8 61.0 23.0M58.8 22.5Q61.8 23.3 62.7 23.4" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M8 12.4l2.7 2.6L16.2 9.4"/></g></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 5.5h16v10.5H9.5L5.5 19.5V16H4z"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/></g></symbol>
+    <!-- Serviços / pilares -->
+    <symbol id="i-scan" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V7a2 2 0 012-2h3M22 5h3a2 2 0 012 2v3M27 22v3a2 2 0 01-2 2h-3M10 27H7a2 2 0 01-2-2v-3"/><path d="M9.5 15.5c3.5-4 9-4.6 13-1.5"/><path d="M11 20c1.5-1.4 3.2-2 5-2s3.5.6 5 2"/><circle cx="16" cy="20.2" r="1.3" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-laser" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26.5l9.5-9.5"/><rect x="12" y="10.5" width="6" height="11" rx="1.6" transform="rotate(45 15 16)"/><path d="M20 12l5.5-5.5M22.5 4.5l1 2.6 2.6 1M27.5 13.5h-2.8M18.5 4.5v2.8"/></g></symbol>
+    <symbol id="i-sprout" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 28V15"/><path d="M16 17c0-5 3.6-8.5 9.5-8.5 0 5.8-3.6 9-9.5 9z"/><path d="M16 21c0-4-2.8-7-7.5-7 0 4.6 2.8 7.3 7.5 7.3z"/><path d="M10 28h12"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M14 4.5l2.3 6.6 6.7 2.4-6.7 2.4L14 22.5l-2.3-6.6L5 13.5l6.7-2.4z"/><path d="M24 19l1 2.8 2.8 1-2.8 1L24 26.6l-1-2.8-2.8-1 2.8-1z"/></g></symbol>
+    <symbol id="i-pen" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 5.5l5 5L12 25l-6.5 1.5L7 20z"/><path d="M18.5 8.5l5 5"/></g></symbol>
+    <symbol id="i-lift" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c3.5 4 8 6 12 6s8.5-2 12-6"/><path d="M8 22.5l-1.6 3M12.3 24.4l-.8 3.3M16 25v3.4M19.7 24.4l.8 3.3M24 22.5l1.6 3"/><path d="M8 13c2.5-3 5-4.4 8-4.4s5.5 1.4 8 4.4"/></g></symbol>
+    <symbol id="i-drop" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4.5s-8 8.6-8 14.2a8 8 0 0016 0C24 13.1 16 4.5 16 4.5z"/><path d="M12.2 19.5a4 4 0 003.8 3.3"/></g></symbol>
+    <symbol id="i-comb" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14.5c4-4.2 10-6 22-3.5"/><path d="M8 13v6M11 11.5V18M14 10.6v6.8M17 10.2v6.6M20 10.2v6.4M23 10.5v6"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <a href="#topo" class="logo" aria-label="Lari Voltolini — início">
+      <svg class="mark" aria-hidden="true"><use href="#i-brow"/></svg>
+      <span class="wm"><b>Lari Voltolini</b><small>Exobrows · Laser</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#metodo">Método</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a href="#agendar" class="btn">Agendar avaliação <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span></button>
+  </div>
+</header>
+<nav class="mobile-menu" id="menu-mobile" aria-label="Menu">
+  <a href="#metodo">Método</a>
+  <a href="#resultados">Resultados</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#duvidas">Dúvidas</a>
+  <a href="#agendar" class="btn btn--wa"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Agendar avaliação</a>
+</nav>
+
+<main id="conteudo">
 
 <!-- HERO -->
-<header class="hero-bg" style="position: relative; min-height: 860px; display: flex; flex-direction: column; justify-content: space-between; padding: 0 clamp(20px, 6vw, 96px)">
-<div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(60,40,28,0.45) 0%, rgba(60,40,28,0.12) 55%, rgba(60,40,28,0) 100%)" aria-hidden="true"></div>
-<nav style="position: relative; max-width: 1248px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 28px 0">
-<a href="#topo" style="font-family: Archivo, sans-serif; font-weight: 600; font-size: 30px; letter-spacing: -0.02em; color: #fff; text-decoration: none">LV</a>
-<div style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
-<a href="#metodo" style="color: #fff; text-decoration: none">Método</a>
-<a href="#servicos" style="color: #fff; text-decoration: none">Serviços</a>
-<a href="#resultados" style="color: #fff; text-decoration: none">Resultados</a>
-<a href="#sobre" style="color: #fff; text-decoration: none">Sobre</a>
-<a href="#duvidas" style="color: #fff; text-decoration: none">Dúvidas</a>
+<section class="hero" id="topo">
+  <div class="hero__media" role="img" aria-label="Mulher com sobrancelhas naturais e bem desenhadas"></div>
+  <div class="container hero__inner">
+    <span class="hero__tag"><i></i>Remoção a laser &amp; Regeneração · Blumenau</span>
+    <h1>
+      <span class="line"><span>Menos pigmento.</span></span>
+      <span class="line"><span>Mais fios</span></span>
+      <span class="line"><span class="serif">naturais.</span></span>
+    </h1>
+    <p class="hero__sub">Recupere a leveza das suas sobrancelhas com o método <strong>LaviBrows®</strong>: removemos o que pesa no olhar e cuidamos para que os seus fios voltem a crescer.</p>
+    <div class="hero__cta">
+      <a href="#agendar" class="btn btn--wa"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Quero minha avaliação</a>
+      <a href="#resultados" class="btn btn--light">Ver resultados <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="hero__foot">
+      <div class="hero__facts">
+        <div class="fact"><b><span data-count="6.4">0</span> mil</b><span>seguidoras no Instagram</span></div>
+        <div class="fact"><b>LaviBrows®</b><span>método próprio de reconstrução</span></div>
+        <div class="fact"><b>BR · ES</b><span>cursos para profissionais</span></div>
+      </div>
+      <a href="#pilares" class="scroll-cue"><i aria-hidden="true"></i>Role para conhecer</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Remoção a laser</span><span><em>Exobrows</em></span><span>Regeneração dos fios</span><span>Nanopigmentação</span><span><em>Brow Lamination</em></span><span>Lash Lifting</span><span>Hidragloss</span>
+    <span>Remoção a laser</span><span><em>Exobrows</em></span><span>Regeneração dos fios</span><span>Nanopigmentação</span><span><em>Brow Lamination</em></span><span>Lash Lifting</span><span>Hidragloss</span>
+  </div>
 </div>
-<a href="#agendar" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border: 1px solid rgba(255,255,255,0.8); border-radius: 8px; color: #fff; text-decoration: none; font-size: 15px">Agendar avaliação <span aria-hidden="true">→</span></a>
-</nav>
-<div style="position: relative; max-width: 1248px; width: 100%; margin: 0 auto; padding-bottom: 24px">
-<p style="margin: 0 0 8px; color: #fff; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase">Remoção a laser &amp; Regeneração · Blumenau</p>
-<p style="margin: 0 0 18px; max-width: 440px; color: #fff; font-size: 20px; line-height: 1.45">Especialista em recuperação de sobrancelhas. Menos pigmento, mais fios naturais.</p>
-<a href="#agendar" style="color: #fff; font-size: 16px; text-underline-offset: 4px">Quero minha avaliação</a>
-<h1 style="margin: 12px 0 0; font-family: Archivo, sans-serif; font-weight: 500; font-size: clamp(64px, 16vw, 236px); line-height: 0.82; letter-spacing: -0.04em; color: #fff">LAVIBROWS<sup style="font-size: 0.2em; vertical-align: top; position: relative; top: 0.3em">®</sup></h1>
-</div>
-</header>
 
 <!-- PILARES -->
-<section id="topo" style="padding: 120px clamp(20px, 6vw, 96px)">
-<div style="max-width: 1248px; margin: 0 auto">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px 40px; margin-bottom: 56px">
-<div>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -0.02em">MENOS PIGMENTO,<br>MAIS FIOS NATURAIS</h2>
-<p style="margin: 14px 0 0; max-width: 320px; font-size: 16px; line-height: 1.5; color: #4A403A">A sobrancelha que você tem hoje pode voltar a ser sua — leve, natural e com fios de verdade.</p>
-</div>
-<span class="serif" style="font-size: clamp(48px, 6vw, 84px); line-height: 1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; color: #2B211B">regeneração.</span>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 24px">
-<div style="background: #F4EEE8; border-radius: 14px; padding: 28px; text-align: center">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141210" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></div>
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">Avaliação completa</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Analisamos pele, fios naturais e o pigmento antigo para definir o melhor caminho para a sua sobrancelha.</p>
-</div>
-<div style="background: #F4EEE8; border-radius: 14px; padding: 28px; text-align: center">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141210" stroke-width="1.6" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"></path></svg></div>
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">Remoção a laser</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Removemos o pigmento que já não valoriza você, com segurança e respeito à sua pele.</p>
-</div>
-</div>
-<div style="display: flex; justify-content: center">
-<img src="img/olhar.webp" alt="Close de olhar com sobrancelha natural" style="width: 100%; max-width: 420px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 50%">
-</div>
-<div style="display: flex; flex-direction: column; gap: 24px">
-<div style="background: #F4EEE8; border-radius: 14px; padding: 28px; text-align: center">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141210" stroke-width="1.6" aria-hidden="true"><path d="M12 21c0-6 0-9 5-14M12 21c0-5-2-8-7-10M12 21V9"></path></svg></div>
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">Regeneração dos fios</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Cuidamos da recuperação dos fios naturais com o protocolo Exobrows, para que eles voltem a crescer.</p>
-</div>
-<div style="background: #F4EEE8; border-radius: 14px; padding: 28px; text-align: center">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141210" stroke-width="1.6" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"></path></svg></div>
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">Resultado natural</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Quando necessário, finalizamos com nanopigmentação leve — só para complementar o que é seu.</p>
-</div>
-</div>
-</div>
-</div>
+<section class="section" id="pilares">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-reveal>Por que aqui</span>
+        <h2 class="h-section" data-split>Sua sobrancelha de volta, <span class="serif">do jeito certo.</span></h2>
+      </div>
+      <p class="lead" data-reveal style="--d:.15s">Cada caso começa com uma avaliação cuidadosa. Nada de fórmula pronta: um plano para a sua pele, os seus fios e a sua história.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillars__col">
+        <article class="card" data-reveal="left"><span class="num">01</span><div class="icon-badge"><svg><use href="#i-scan"/></svg></div><h3>Avaliação completa</h3><p>Analisamos pele, fios naturais e o pigmento antigo para definir o melhor caminho.</p></article>
+        <article class="card" data-reveal="left" style="--d:.12s"><span class="num">02</span><div class="icon-badge"><svg><use href="#i-laser"/></svg></div><h3>Remoção a laser</h3><p>Clareamos o pigmento que já não valoriza você, com segurança e respeito à pele.</p></article>
+      </div>
+      <div class="pillars__img" data-reveal="scale"><span class="orbit" aria-hidden="true"></span><img src="img/olhar.webp" alt="Close de olhar com sobrancelha natural" loading="lazy" width="1342" height="896"></div>
+      <div class="pillars__col">
+        <article class="card" data-reveal="right"><span class="num">03</span><div class="icon-badge"><svg><use href="#i-sprout"/></svg></div><h3>Regeneração dos fios</h3><p>O protocolo Exobrows cuida da recuperação dos fios naturais para que voltem a crescer.</p></article>
+        <article class="card" data-reveal="right" style="--d:.12s"><span class="num">04</span><div class="icon-badge"><svg><use href="#i-spark"/></svg></div><h3>Resultado natural</h3><p>Quando faz sentido, finalizamos com nanopigmentação leve, só para complementar o que é seu.</p></article>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- MÉTODO -->
-<section id="metodo">
-<div style="text-align: center; padding: 0 20px 56px">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.01em">O MÉTODO</h2>
-<p class="serif" style="margin: 4px 0 0; font-size: clamp(40px, 5vw, 64px); line-height: 1">LaviBrows®</p>
-</div>
-<div style="display: flex; flex-wrap: wrap">
-<img src="img/lari-studio.webp" alt="Lari Voltolini em seu estúdio" style="flex: 1 1 420px; min-width: 0; width: 100%; height: 760px; object-fit: cover; object-position: center 35%">
-<div style="flex: 1 1 520px; min-width: 0; padding: 56px clamp(20px, 4vw, 56px); display: flex; flex-direction: column; justify-content: center; gap: 32px">
-<div>
-<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">ENTRE O ANTES</h3>
-<p class="serif" style="margin: 0; font-size: 44px; line-height: 1.05">e o depois, existe um processo.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<div style="background: #FBF3EF; border-radius: 14px; padding: 24px">
-<span style="display: inline-block; background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 13px">Etapa 01</span>
-<h4 style="margin: 18px 0 8px; font-size: 19px; font-weight: 600">Avaliação</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Entendemos sua história, o pigmento antigo e o estado dos fios.</p>
-</div>
-<div style="background: #EFEDE6; border-radius: 14px; padding: 24px">
-<span style="display: inline-block; background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 13px">Etapa 02</span>
-<h4 style="margin: 18px 0 8px; font-size: 19px; font-weight: 600">Remoção a laser</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Clareamos o pigmento que pesa no olhar, sessão a sessão.</p>
-</div>
-<div style="background: #EFEDE6; border-radius: 14px; padding: 24px">
-<span style="display: inline-block; background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 13px">Etapa 03</span>
-<h4 style="margin: 18px 0 8px; font-size: 19px; font-weight: 600">Regeneração</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Estimulamos o crescimento e a recuperação dos fios naturais.</p>
-</div>
-<div style="background: #FBF3EF; border-radius: 14px; padding: 24px">
-<span style="display: inline-block; background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 13px">Etapa 04</span>
-<h4 style="margin: 18px 0 8px; font-size: 19px; font-weight: 600">Finalização</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A403A">Se fizer sentido, nanopigmentação leve para harmonizar.</p>
-</div>
-</div>
-<p style="margin: 0; font-size: 16px; color: #4A403A">Cada sobrancelha tem o seu tempo. O seu plano é feito sob medida.</p>
-</div>
-</div>
+<section class="section method" id="metodo">
+  <div class="container method__grid">
+    <figure class="method__photo" data-reveal="left" style="margin:0">
+      <img src="img/lari-studio.webp" alt="Lari Voltolini em seu estúdio" loading="lazy" width="636" height="1158">
+      <figcaption><svg aria-hidden="true"><use href="#i-brow"/></svg>Cada sobrancelha tem o seu tempo. O seu plano é feito sob medida.</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow" data-reveal>O método LaviBrows®</span>
+      <h2 class="h-section" data-split>Entre o antes e o depois, <span class="serif">existe um processo.</span></h2>
+      <ol class="steps">
+        <span class="steps__progress" aria-hidden="true"></span>
+        <li class="step" data-reveal><span class="step__dot">01</span><div><h3>Avaliação</h3><p>Entendemos a sua história, o tipo de pigmento antigo e o estado dos seus fios. É aqui que o plano nasce.</p></div></li>
+        <li class="step" data-reveal><span class="step__dot">02</span><div><h3>Remoção a laser</h3><p>Sessão a sessão, clareamos o pigmento que pesa no olhar, sempre respeitando o tempo de recuperação da pele.</p></div></li>
+        <li class="step" data-reveal><span class="step__dot">03</span><div><h3>Regeneração</h3><p>Com o protocolo Exobrows, estimulamos o crescimento e a recuperação dos fios naturais.</p></div></li>
+        <li class="step" data-reveal><span class="step__dot">04</span><div><h3>Finalização</h3><p>Se fizer sentido, uma nanopigmentação leve harmoniza o desenho e devolve o equilíbrio ao rosto.</p></div></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <!-- RESULTADOS -->
-<section id="resultados" style="display: flex; flex-wrap: wrap-reverse">
-<div style="flex: 1 1 520px; min-width: 0; padding: 72px clamp(20px, 4vw, 56px); display: flex; flex-direction: column; gap: 28px">
-<div>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">RESULTADOS</h2>
-<p class="serif" style="margin: 0; font-size: 44px; line-height: 1.05">reais de clientes</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
-<figure style="margin: 0; background: #FBF3EF; border-radius: 14px; padding: 10px">
-<img src="img/antes-depois-1.webp" alt="Antes e depois: sobrancelha falhada que voltou a ter fios" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; display: block">
-<figcaption style="padding: 12px 6px 6px; font-size: 15px; line-height: 1.4"><strong style="font-weight: 600">Regeneração</strong><br><span style="color: #4A403A">Fios de volta, desenho natural</span></figcaption>
-</figure>
-<figure style="margin: 0; background: #EFEDE6; border-radius: 14px; padding: 10px">
-<img src="img/antes-depois-2.webp" alt="Antes e depois: remoção de micropigmentação antiga" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; display: block">
-<figcaption style="padding: 12px 6px 6px; font-size: 15px; line-height: 1.4"><strong style="font-weight: 600">Remoção a laser</strong><br><span style="color: #4A403A">Pigmento antigo suavizado</span></figcaption>
-</figure>
-<figure style="margin: 0; background: #FBF3EF; border-radius: 14px; padding: 10px">
-<img src="img/resultado-fios.webp" alt="Sobrancelha com fios naturais após o tratamento" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 10px; display: block">
-<figcaption style="padding: 12px 6px 6px; font-size: 15px; line-height: 1.4"><strong style="font-weight: 600">Fios naturais</strong><br><span style="color: #4A403A">Leveza que valoriza o olhar</span></figcaption>
-</figure>
-</div>
-<p style="margin: 0; font-size: 16px; color: #4A403A">Resultados individuais variam conforme pele, fios e histórico de cada cliente.</p>
-</div>
-<img src="img/cuidado.webp" alt="Mulher tocando o rosto com sobrancelhas naturais" style="flex: 1 1 420px; min-width: 0; width: 100%; height: 720px; object-fit: cover; object-position: 30% center">
+<section class="section" id="resultados">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-reveal>Resultados</span>
+        <h2 class="h-section" data-split>Transformações <span class="serif">reais.</span></h2>
+      </div>
+      <a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener" class="link-arrow" data-reveal>Ver mais no Instagram <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+    <div class="results">
+      <figure class="result" data-reveal>
+        <div class="result__img"><img src="img/antes-depois-1.webp" alt="Antes e depois: sobrancelha falhada que voltou a ter fios" loading="lazy" width="1088" height="1093"><div class="ba"><span>Antes</span><span>Depois</span></div></div>
+        <figcaption><div><b>Regeneração</b><span>Fios de volta, desenho natural</span></div><svg aria-hidden="true"><use href="#i-arrow"/></svg></figcaption>
+      </figure>
+      <figure class="result" data-reveal style="--d:.12s">
+        <div class="result__img"><img src="img/antes-depois-2.webp" alt="Antes e depois: remoção de micropigmentação antiga" loading="lazy" width="1084" height="1093"><div class="ba"><span>Antes</span><span>Depois</span></div></div>
+        <figcaption><div><b>Remoção a laser</b><span>Pigmento antigo suavizado</span></div><svg aria-hidden="true"><use href="#i-arrow"/></svg></figcaption>
+      </figure>
+      <figure class="result" data-reveal style="--d:.24s">
+        <div class="result__img"><img src="img/resultado-fios.webp" alt="Sobrancelha durante o processo de recuperação" loading="lazy" width="610" height="1093" style="object-position:center 35%"></div>
+        <figcaption><div><b>O processo</b><span>Leveza que valoriza o olhar</span></div><svg aria-hidden="true"><use href="#i-arrow"/></svg></figcaption>
+      </figure>
+    </div>
+    <p class="note" data-reveal>Resultados individuais variam conforme pele, fios e histórico de cada cliente.</p>
+  </div>
 </section>
 
-<!-- CONSCIÊNCIA -->
-<section class="brow-bg" style="position: relative; margin-top: 96px; padding: 120px clamp(20px, 6vw, 96px) 96px; color: #fff">
-<div style="position: absolute; inset: 0; background: rgba(40,26,18,0.45)" aria-hidden="true"></div>
-<div style="position: relative; max-width: 1248px; margin: 0 auto">
-<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; justify-content: space-between">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 500; font-size: clamp(56px, 11vw, 168px); line-height: 0.88; letter-spacing: -0.04em; color: rgba(255,255,255,0.88)">SEUS<br>FIOS DE<br>VOLTA</h2>
-<p style="margin: 0; max-width: 300px; font-size: 16px; line-height: 1.6">Anos de micropigmentação, retoques e pinça podem enfraquecer os fios. A boa notícia: em muitos casos, eles podem ser recuperados com o cuidado certo.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end; margin-top: 96px">
-<p style="margin: 0; max-width: 300px; font-size: clamp(26px, 3vw, 36px); line-height: 1.2">Sua sobrancelha conta a sua história.</p>
-<div style="max-width: 440px">
-<p style="margin: 0 0 14px; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; text-transform: uppercase">Revele as <span class="serif">sobrancelhas</span> que já existem em você.</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6">Perda de fios nas sobrancelhas também pode ser sinal de condições como a alopecia frontal fibrosante. Por isso, toda jornada começa com uma avaliação cuidadosa — e, quando preciso, orientação para buscar acompanhamento médico.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; margin-top: 72px">
-<p style="margin: 0; font-size: 28px"><span class="serif">Leveza</span> no olhar, de novo.</p>
-<a href="#agendar" style="color: #fff; font-size: 16px; text-underline-offset: 4px">Quero recuperar meus fios</a>
-</div>
-</div>
+<!-- STATEMENT -->
+<section class="section statement" aria-labelledby="st-title">
+  <div class="statement__bg" data-parallax="0.12" aria-hidden="true"></div>
+  <div class="container">
+    <span class="eyebrow" style="color:#E7CBB2" data-reveal>Recuperação de sobrancelhas</span>
+    <h2 class="statement__big" id="st-title" data-split style="margin-top:22px">Seus fios <span class="serif">de volta.</span></h2>
+    <div class="statement__row">
+      <div data-reveal><h3>Anos de pigmento</h3><p>Micropigmentações antigas, retoques e pinça podem enfraquecer os fios ao longo do tempo.</p></div>
+      <div data-reveal style="--d:.12s"><h3>Ainda há caminho</h3><p>Em muitos casos, os fios podem ser recuperados com o cuidado e o tempo certos.</p></div>
+      <div data-reveal style="--d:.24s"><h3>Olhar atento</h3><p>Perda de fios também pode ser sinal de condições como a alopecia frontal fibrosante. Quando preciso, orientamos a buscar acompanhamento médico.</p></div>
+    </div>
+  </div>
 </section>
 
 <!-- SERVIÇOS -->
-<section id="servicos" style="display: flex; flex-wrap: wrap; background: #F6F5F3">
-<div style="flex: 1 1 520px; min-width: 0; padding: 88px clamp(20px, 6vw, 96px); display: flex; flex-direction: column; gap: 36px">
-<div>
-<p class="serif" style="margin: 0; font-size: clamp(36px, 4vw, 52px); line-height: 1">Cuidado completo para o olhar</p>
-<h2 style="margin: 4px 0 14px; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">SERVIÇOS</h2>
-<p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.6; color: #4A403A">Tratamentos pensados para devolver naturalidade, saúde aos fios e confiança no espelho.</p>
-</div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; font-size: 19px"><span>Remoção de micropigmentação a laser</span><span aria-hidden="true">→</span></li>
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; font-size: 19px"><span>Regeneração de sobrancelhas — Exobrows</span><span aria-hidden="true">→</span></li>
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; font-size: 19px"><span>Nanopigmentação</span><span aria-hidden="true">→</span></li>
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; font-size: 19px"><span>Brow Lamination</span><span aria-hidden="true">→</span></li>
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; font-size: 19px"><span>Lash Lifting</span><span aria-hidden="true">→</span></li>
-<li style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #DDD6CF; border-bottom: 1px solid #DDD6CF; font-size: 19px"><span>Limpeza de pele &amp; Hidragloss</span><span aria-hidden="true">→</span></li>
-</ul>
-</div>
-<img src="img/sobrancelha-luz.webp" alt="Detalhe de sobrancelha com fios naturais sob luz suave" style="flex: 1 1 420px; min-width: 0; width: 100%; height: 680px; object-fit: cover">
+<section class="section" id="servicos">
+  <div class="container services">
+    <div>
+      <span class="eyebrow" data-reveal>Serviços</span>
+      <h2 class="h-section" data-split>Cuidado completo <span class="serif">para o olhar.</span></h2>
+      <p class="lead" data-reveal style="margin:20px 0 36px">Tratamentos pensados para devolver naturalidade, saúde aos fios e confiança no espelho.</p>
+      <ul class="svc-list">
+        <li class="svc" data-reveal><a href="#agendar"><span class="svc__ico"><svg><use href="#i-laser"/></svg></span><span><b>Remoção de micropigmentação a laser</b><small>Clareia pigmentos antigos com segurança</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li class="svc" data-reveal style="--d:.06s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-sprout"/></svg></span><span><b>Regeneração de sobrancelhas — Exobrows</b><small>Recuperação dos fios naturais</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li class="svc" data-reveal style="--d:.12s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-pen"/></svg></span><span><b>Nanopigmentação</b><small>Fio a fio leve, para complementar</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li class="svc" data-reveal style="--d:.18s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-comb"/></svg></span><span><b>Brow Lamination</b><small>Fios alinhados e volume natural</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li class="svc" data-reveal style="--d:.24s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-lift"/></svg></span><span><b>Lash Lifting</b><small>Curvatura e destaque para os cílios</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li class="svc" data-reveal style="--d:.3s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-drop"/></svg></span><span><b>Limpeza de pele &amp; Hidragloss</b><small>Pele limpa, hidratada e luminosa</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="services__img" data-reveal="scale">
+      <img src="img/cuidado.webp" alt="Mulher tocando o rosto com sobrancelhas naturais" loading="lazy" width="1456" height="820">
+      <a href="#agendar" class="services__badge" aria-label="Agendar avaliação">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-family="Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="currentColor"><textPath href="#circ">AGENDE SUA AVALIAÇÃO · LAVIBROWS® · </textPath></text></svg>
+      </a>
+    </div>
+  </div>
 </section>
 
 <!-- SOBRE -->
-<section id="sobre" style="padding: 112px clamp(20px, 6vw, 96px); background: #F6F5F3; border-top: 1px solid #E7E1DA">
-<div style="max-width: 1248px; margin: 0 auto; text-align: center">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">QUEM CUIDA</h2>
-<p class="serif" style="margin: 0; font-size: clamp(40px, 5vw, 60px); line-height: 1.05">de você</p>
-</div>
-<div style="max-width: 1100px; margin: 56px auto 0; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: center">
-<div style="flex: 0 1 360px; aspect-ratio: 5 / 7; border: 1px solid #141210; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: 40px">
-<img src="img/lari-retrato.webp" alt="Retrato de Lari Voltolini" style="width: 82%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; transform: rotate(-6deg)">
-</div>
-<div style="flex: 1 1 380px; max-width: 480px">
-<h3 style="margin: 0 0 6px; font-family: Archivo, sans-serif; font-weight: 500; font-size: 40px; letter-spacing: -0.01em">Lari Voltolini</h3>
-<p style="margin: 0 0 18px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5A44">Especialista em recuperação de sobrancelhas</p>
-<p style="margin: 0 0 14px; font-size: 17px; line-height: 1.65">Criadora do método LaviBrows®, Lari se dedica a devolver às mulheres sobrancelhas leves e naturais: menos pigmento, mais fios de verdade.</p>
-<p style="margin: 0 0 24px; font-size: 17px; line-height: 1.65; color: #4A403A">Além dos atendimentos em Blumenau, ela compartilha o método com outras profissionais em cursos no Brasil e no exterior.</p>
-<a href="https://www.instagram.com/larivoltolini.exobrows/" style="font-size: 16px; text-underline-offset: 4px">Ver a jornada no Instagram</a>
-</div>
-</div>
+<section class="section about" id="sobre">
+  <div class="container about__grid">
+    <div class="about__frame" data-reveal="scale">
+      <img src="img/lari-retrato.webp" alt="Retrato de Lari Voltolini" loading="lazy" width="1088" height="1088">
+      <span class="about__sig">Lari ♡</span>
+    </div>
+    <div>
+      <span class="eyebrow" data-reveal>Quem cuida de você</span>
+      <h3 data-reveal>Lari Voltolini</h3>
+      <p class="role" data-reveal>Especialista em recuperação de sobrancelhas</p>
+      <p data-reveal>Criadora do método <strong>LaviBrows®</strong>, Lari se dedica a devolver às mulheres sobrancelhas leves e naturais: menos pigmento, mais fios de verdade.</p>
+      <p data-reveal>Além dos atendimentos em Blumenau, ela compartilha o método com outras profissionais em cursos no Brasil e no exterior.</p>
+      <ul class="checks">
+        <li data-reveal><svg><use href="#i-check"/></svg>Método próprio LaviBrows®</li>
+        <li data-reveal style="--d:.06s"><svg><use href="#i-check"/></svg>Remoção a laser e regeneração</li>
+        <li data-reveal style="--d:.12s"><svg><use href="#i-check"/></svg>Plano individual para cada caso</li>
+        <li data-reveal style="--d:.18s"><svg><use href="#i-check"/></svg>Formadora de profissionais</li>
+      </ul>
+      <a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener" class="btn" data-reveal><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Acompanhe no Instagram</a>
+    </div>
+  </div>
 </section>
 
 <!-- CAPTAÇÃO -->
-<section id="agendar" class="eyes-bg" style="position: relative; padding: 112px clamp(20px, 6vw, 96px)">
-<div style="position: absolute; inset: 0; background: rgba(36,24,16,0.55)" aria-hidden="true"></div>
-<div style="position: relative; max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 380px; max-width: 520px; color: #fff">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: clamp(36px, 4vw, 52px); letter-spacing: -0.01em; line-height: 1">AGENDE SUA</h2>
-<p class="serif" style="margin: 0 0 20px; font-size: clamp(44px, 5vw, 68px); line-height: 1">avaliação</p>
-<p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6">Conte um pouco sobre a sua sobrancelha. A Lari analisa o seu caso e indica o melhor caminho — remoção, regeneração ou os dois.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
-<li>— Atendimento individual em Blumenau</li>
-<li>— Plano personalizado para o seu caso</li>
-<li>— Resposta direto no seu WhatsApp</li>
-</ul>
-</div>
-<form id="lead-form" style="flex: 1 1 380px; max-width: 480px; background: #fff; border-radius: 18px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 22px">Quero recuperar minhas sobrancelhas</p>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Seu nome
-<input class="field" type="text" name="nome" required placeholder="Como podemos te chamar?">
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">WhatsApp
-<input class="field" type="tel" name="whatsapp" required placeholder="(47) 90000-0000">
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Qual é a sua situação?
-<select class="field" name="situacao">
-<option value="Quero remover uma micropigmentação antiga">Quero remover uma micropigmentação antiga</option>
-<option value="Minhas sobrancelhas estão falhadas">Minhas sobrancelhas estão falhadas</option>
-<option value="Quero recuperar meus fios naturais">Quero recuperar meus fios naturais</option>
-<option value="Tenho interesse em outro serviço">Tenho interesse em outro serviço</option>
-</select>
-</label>
-<button type="submit" style="min-height: 56px; border: 0; border-radius: 10px; background: #141210; color: #fff; font: 600 16px Inter, sans-serif; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px">Enviar e falar no WhatsApp <span aria-hidden="true">→</span></button>
-<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #5C5049; text-align: center">Seus dados são usados apenas para retornar o seu contato.</p>
-</form>
-</div>
+<section class="section lead-sec" id="agendar">
+  <div class="lead-sec__bg" data-parallax="0.08" aria-hidden="true"></div>
+  <div class="container">
+    <div>
+      <span class="eyebrow" data-reveal>Agende sua avaliação</span>
+      <h2 class="h-section" data-split>Vamos recuperar <span class="serif">as suas sobrancelhas?</span></h2>
+      <p class="lead" data-reveal style="margin-top:20px">Conte um pouco sobre o seu caso. A Lari analisa e indica o melhor caminho: remoção, regeneração ou os dois.</p>
+      <ul class="perks">
+        <li data-reveal><i><svg><use href="#i-user"/></svg></i>Atendimento individual e personalizado</li>
+        <li data-reveal style="--d:.08s"><i><svg><use href="#i-pin"/></svg></i>Estúdio em Blumenau, SC</li>
+        <li data-reveal style="--d:.16s"><i><svg><use href="#i-chat"/></svg></i>Resposta direto no seu WhatsApp</li>
+      </ul>
+    </div>
+    <form class="form" id="lead-form" novalidate data-reveal="right">
+      <h3>Quero minha avaliação</h3>
+      <p>Leva menos de 1 minuto.</p>
+      <div class="field"><input id="f-nome" name="nome" type="text" placeholder=" " autocomplete="name" required><label for="f-nome">Seu nome</label></div>
+      <div class="field"><input id="f-whats" name="whatsapp" type="tel" inputmode="tel" placeholder=" " autocomplete="tel" required><label for="f-whats">WhatsApp com DDD</label></div>
+      <div class="field">
+        <select id="f-sit" name="situacao">
+          <option>Quero remover uma micropigmentação antiga</option>
+          <option>Minhas sobrancelhas estão falhadas</option>
+          <option>Quero recuperar meus fios naturais</option>
+          <option>Tenho interesse em outro serviço</option>
+        </select>
+        <label for="f-sit">Qual é a sua situação?</label>
+        <svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>
+      </div>
+      <button type="submit" class="btn btn--wa"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Enviar pelo WhatsApp <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <small><svg aria-hidden="true"><use href="#i-lock"/></svg>Seus dados são usados apenas para retornar o seu contato.</small>
+    </form>
+  </div>
 </section>
 
-<!-- DÚVIDAS -->
-<section id="duvidas" style="padding: 112px clamp(20px, 6vw, 96px)">
-<div style="max-width: 920px; margin: 0 auto">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">DÚVIDAS</h2>
-<p class="serif" style="margin: 0 0 40px; font-size: clamp(40px, 5vw, 60px); line-height: 1.05">frequentes</p>
-<details style="border-top: 1px solid #DDD6CF; padding: 22px 0">
-<summary style="display: flex; justify-content: space-between; gap: 16px; font-size: 19px; font-weight: 500">Quantas sessões de remoção vou precisar?<span class="plus" aria-hidden="true" style="transition: transform .2s">+</span></summary>
-<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A403A">Depende do tipo, da cor e da profundidade do pigmento, além da resposta da sua pele. Na avaliação, a Lari monta um plano e explica o que esperar no seu caso.</p>
-</details>
-<details style="border-top: 1px solid #DDD6CF; padding: 22px 0">
-<summary style="display: flex; justify-content: space-between; gap: 16px; font-size: 19px; font-weight: 500">Meus fios podem voltar a crescer?<span class="plus" aria-hidden="true" style="transition: transform .2s">+</span></summary>
-<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A403A">Em muitos casos, sim. O protocolo Exobrows cuida da recuperação dos fios naturais. A avaliação mostra o potencial de regeneração da sua sobrancelha.</p>
-</details>
-<details style="border-top: 1px solid #DDD6CF; padding: 22px 0">
-<summary style="display: flex; justify-content: space-between; gap: 16px; font-size: 19px; font-weight: 500">Preciso remover tudo para fazer uma nova pigmentação?<span class="plus" aria-hidden="true" style="transition: transform .2s">+</span></summary>
-<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A403A">Nem sempre. Removemos o que já não valoriza você e, quando faz sentido, finalizamos com uma nanopigmentação leve, só para complementar os fios.</p>
-</details>
-<details style="border-top: 1px solid #DDD6CF; border-bottom: 1px solid #DDD6CF; padding: 22px 0">
-<summary style="display: flex; justify-content: space-between; gap: 16px; font-size: 19px; font-weight: 500">Onde é o atendimento?<span class="plus" aria-hidden="true" style="transition: transform .2s">+</span></summary>
-<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A403A">Em Blumenau (SC). O endereço completo é enviado no WhatsApp ao confirmar o seu horário.</p>
-</details>
-</div>
+<!-- FAQ -->
+<section class="section" id="duvidas">
+  <div class="container faq">
+    <div class="faq__aside">
+      <span class="eyebrow" data-reveal>Dúvidas frequentes</span>
+      <h2 class="h-section" data-split>Ficou alguma <span class="serif">dúvida?</span></h2>
+      <p class="lead" data-reveal>Se a sua pergunta não estiver aqui, fale direto com a Lari.</p>
+      <a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener" class="btn btn--wa" data-reveal><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Chamar no WhatsApp</a>
+    </div>
+    <div class="acc" data-reveal>
+      <div class="acc__item"><button class="acc__btn" type="button" aria-expanded="false">Quantas sessões de remoção vou precisar?<span class="acc__plus" aria-hidden="true"></span></button><div class="acc__panel"><p>Depende do tipo, da cor e da profundidade do pigmento, além da resposta da sua pele. Na avaliação, a Lari monta um plano e explica o que esperar no seu caso.</p></div></div>
+      <div class="acc__item"><button class="acc__btn" type="button" aria-expanded="false">Meus fios podem voltar a crescer?<span class="acc__plus" aria-hidden="true"></span></button><div class="acc__panel"><p>Em muitos casos, sim. O protocolo Exobrows cuida da recuperação dos fios naturais, e a avaliação mostra o potencial de regeneração da sua sobrancelha.</p></div></div>
+      <div class="acc__item"><button class="acc__btn" type="button" aria-expanded="false">Preciso remover tudo para fazer uma nova pigmentação?<span class="acc__plus" aria-hidden="true"></span></button><div class="acc__panel"><p>Nem sempre. Removemos o que já não valoriza você e, quando faz sentido, finalizamos com uma nanopigmentação leve, só para complementar os fios.</p></div></div>
+      <div class="acc__item"><button class="acc__btn" type="button" aria-expanded="false">A remoção a laser dói?<span class="acc__plus" aria-hidden="true"></span></button><div class="acc__panel"><p>A sensação varia de pessoa para pessoa. Na avaliação, a Lari explica como é a sessão e os cuidados antes e depois, para você se sentir segura.</p></div></div>
+      <div class="acc__item"><button class="acc__btn" type="button" aria-expanded="false">Onde é o atendimento?<span class="acc__plus" aria-hidden="true"></span></button><div class="acc__panel"><p>Em Blumenau (SC). O endereço completo é enviado pelo WhatsApp quando o seu horário é confirmado.</p></div></div>
+    </div>
+  </div>
 </section>
 
 <!-- INSTAGRAM -->
-<section style="background: #F4EEE8; padding: 96px 0 0; text-align: center">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.01em">ACOMPANHE</h2>
-<a href="https://www.instagram.com/larivoltolini.exobrows/" class="serif" style="display: inline-block; margin: 0 0 56px; font-size: clamp(34px, 5vw, 60px); line-height: 1.1; color: #4A403A; text-decoration: none">@larivoltolini.exobrows</a>
-<div style="display: flex; gap: 12px; justify-content: center; align-items: flex-start; overflow: hidden; padding: 0 12px">
-<img src="img/lari-retrato.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; flex-shrink: 0">
-<img src="img/antes-depois-1.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; margin-top: 56px; flex-shrink: 0">
-<img src="img/resultado-fios.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; flex-shrink: 0">
-<img src="img/lari-studio.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; object-position: center 30%; border-radius: 10px; margin-top: 56px; flex-shrink: 0">
-<img src="img/antes-depois-2.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; flex-shrink: 0">
-<img src="img/sobrancelha-luz.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; margin-top: 56px; flex-shrink: 0">
-<img src="img/cuidado.webp" alt="" style="width: 180px; height: 220px; object-fit: cover; border-radius: 10px; flex-shrink: 0">
-</div>
+<section class="insta" aria-labelledby="ig-title">
+  <span class="eyebrow" data-reveal id="ig-title">Acompanhe a jornada</span><br>
+  <a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener" class="handle" data-reveal><svg aria-hidden="true"><use href="#i-ig"/></svg>@larivoltolini.exobrows</a>
+  <div class="insta__track" aria-hidden="true">
+    <img src="img/lari-retrato.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/antes-depois-1.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/olhar.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/lari-studio.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/antes-depois-2.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/sobrancelha-luz.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/resultado-fios.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/cuidado.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/lari-retrato.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/antes-depois-1.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/olhar.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/lari-studio.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/antes-depois-2.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/sobrancelha-luz.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/resultado-fios.webp" alt="" loading="lazy" width="220" height="280">
+    <img src="img/cuidado.webp" alt="" loading="lazy" width="220" height="280">
+  </div>
 </section>
 
-<!-- RODAPÉ -->
-<footer style="background: #141210; color: #EDE6DF; padding: 64px clamp(20px, 6vw, 96px) 40px">
-<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
-<div>
-<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 600; font-size: 34px; color: #fff">Lari Voltolini</p>
-<p style="margin: 6px 0 0; font-size: 15px">Remoção a laser &amp; Regeneração de Sobrancelhas · Blumenau, SC</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
-<a href="https://wa.me/message/IQBUM67ZMDDYM1" style="color: #fff">WhatsApp</a>
-<a href="https://www.instagram.com/larivoltolini.exobrows/" style="color: #fff">Instagram</a>
-<a href="#agendar" style="color: #fff">Agendar avaliação</a>
-</div>
-</div>
-<p style="max-width: 1248px; margin: 40px auto 0; font-size: 13px; color: #B5ABA2">LaviBrows® · Método de reconstrução de sobrancelhas</p>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <a href="#topo" class="logo" aria-label="Lari Voltolini — voltar ao topo">
+        <svg class="mark" aria-hidden="true"><use href="#i-brow"/></svg>
+        <span class="wm"><b>Lari Voltolini</b><small>Exobrows · Laser</small></span>
+      </a>
+      <div class="footer__cta">
+        <h3>Pronta para a sua <span class="serif">nova fase?</span></h3>
+        <a href="#agendar" class="btn btn--wa" style="--bg:#F3E7DB;--fg:#1E1612"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Agendar avaliação</a>
+      </div>
+    </div>
+    <div class="footer__cols">
+      <div><h4>Contato</h4><a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener"><svg aria-hidden="true" style="fill:currentColor"><use href="#i-wa"/></svg>WhatsApp</a><a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@larivoltolini.exobrows</a><span><svg aria-hidden="true"><use href="#i-pin"/></svg>Blumenau, SC</span></div>
+      <div><h4>Navegue</h4><a href="#metodo">O método</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a></div>
+      <div><h4>Para profissionais</h4><a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener">Cursos LaviBrows® (Brasil e Espanha)</a></div>
+    </div>
+    <div class="footer__bottom"><span>© <span id="year">2026</span> Lari Voltolini · LaviBrows®</span><span>Remoção a laser &amp; Regeneração de Sobrancelhas</span></div>
+  </div>
 </footer>
 
-<a href="https://wa.me/message/IQBUM67ZMDDYM1" aria-label="Falar no WhatsApp" style="position: fixed; right: 24px; bottom: 24px; width: 60px; height: 60px; border-radius: 50%; background: #141210; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,0.2); z-index: 10"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.3-1.7-2.7-2.7l.8-1-1-2z"></path></svg></a>
+<a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener" class="wa-float" aria-label="Falar com a Lari no WhatsApp">
+  <span class="wa-float__bubble">Fale com a Lari</span>
+  <span class="wa-float__btn"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+</a>
+<div class="toast" role="status" aria-live="polite"><svg aria-hidden="true"><use href="#i-check"/></svg><span></span></div>
 
-</div>
-<script>
-document.getElementById('lead-form').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target;
-  var msg='Olá, Lari! Meu nome é '+f.nome.value+'. '+f.situacao.value+'. Meu WhatsApp: '+f.whatsapp.value+'. Gostaria de agendar uma avaliação.';
-  try{navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(err){}
-  window.open('https://wa.me/message/IQBUM67ZMDDYM1','_blank','noopener');
-});
-</script>
+<script src="main.js" defer></script>
 </body>
 </html>
