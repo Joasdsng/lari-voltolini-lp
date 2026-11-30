@@ -78,7 +78,7 @@
 /* Na prática */
 .m-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .m-results figure{margin:0;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -40px rgba(80,50,30,.35)}
-.m-results img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform 1.2s var(--ease)}
+.m-results img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
 .m-results figure:hover img{transform:scale(1.05)}
 .m-results figcaption{padding:16px 22px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--espresso)}
 
