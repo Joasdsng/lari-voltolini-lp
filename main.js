@@ -113,10 +113,9 @@
     var dots = steps.querySelectorAll('.step__dot');
     var t0 = 0, tLen = 1;
     var placeThread = function () {
-      var sr = steps.getBoundingClientRect();
-      var a = dots[0].getBoundingClientRect(), b = dots[dots.length - 1].getBoundingClientRect();
-      t0 = a.top + a.height / 2 - sr.top;
-      tLen = Math.max(1, (b.top + b.height / 2) - (a.top + a.height / 2));
+      var mid = function (d) { return d.parentNode.offsetTop + d.offsetTop + d.offsetHeight / 2; };
+      t0 = mid(dots[0]);
+      tLen = Math.max(1, mid(dots[dots.length - 1]) - t0);
       thread.style.top = t0 + 'px';
       thread.style.bottom = 'auto';
       thread.style.height = tLen + 'px';
