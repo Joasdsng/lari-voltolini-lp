@@ -101,7 +101,7 @@ button,input,select{font:inherit}
 .hero__foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-top:clamp(48px,8vh,96px);padding-top:26px;border-top:1px solid rgba(255,255,255,.28);opacity:0;animation:fadeUp 1s .9s var(--ease) forwards}
 .hero__facts{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px)}
 .fact b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.02em;line-height:1}
-.fact span{display:block;margin-top:6px;font-size:13px;opacity:.85}
+.fact > span{display:block;margin-top:6px;font-size:13px;opacity:.85}
 .scroll-cue{display:inline-flex;align-items:center;gap:12px;font-size:13px;text-decoration:none;opacity:.9}
 .scroll-cue i{position:relative;width:26px;height:42px;border:1.5px solid rgba(255,255,255,.8);border-radius:20px}
 .scroll-cue i::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:wheel 1.8s infinite}
