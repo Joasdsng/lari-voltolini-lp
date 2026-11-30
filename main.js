@@ -50,6 +50,17 @@
         } else if (n.nodeType === 1 && n.tagName !== 'BR') { walk(n); }
       });
     })(el);
+    /* mantém as duas últimas palavras juntas */
+    var ws = el.querySelectorAll('.w');
+    if (ws.length > 3) {
+      var a = ws[ws.length - 2], b = ws[ws.length - 1];
+      if (a.parentNode === b.parentNode) {
+        var keep = document.createElement('span'); keep.className = 'keep';
+        a.parentNode.insertBefore(keep, a);
+        keep.appendChild(a); keep.appendChild(document.createTextNode(' ')); keep.appendChild(b);
+        var nx = keep.nextSibling; if (nx && nx.nodeType === 3 && !nx.textContent.trim()) nx.remove();
+      }
+    }
     el.classList.add('split');
   });
 
