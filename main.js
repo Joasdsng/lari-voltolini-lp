@@ -107,13 +107,13 @@
   /* ---- Linha do tempo do método ---- */
   var steps = document.querySelector('.steps');
   if (steps) {
-    var bar = steps.querySelector('.steps__progress');
+    var bar = steps.querySelector('.steps__thread .t-fg');
     var items = steps.querySelectorAll('.step');
     var updateSteps = function () {
       var r = steps.getBoundingClientRect();
       var mid = window.innerHeight * 0.6;
-      var h = Math.max(0, Math.min(r.height - 20, mid - r.top));
-      bar.style.height = h + 'px';
+      var p = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      bar.style.strokeDashoffset = (1 - p).toFixed(3);
       items.forEach(function (it) {
         it.classList.toggle('is-active', it.getBoundingClientRect().top + 28 < mid);
       });
