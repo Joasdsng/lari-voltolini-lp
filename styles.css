@@ -466,3 +466,5 @@ p,li,blockquote,figcaption{text-wrap:pretty}
   .select__list li{font-size:14px;padding:11px 12px}
   .marquee__track span::after{width:11px;height:18px}
 }
+.form small{justify-content:flex-start;align-items:flex-start;text-align:left}
+.form small svg{margin-top:2px;flex:none}
