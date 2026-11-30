@@ -117,7 +117,7 @@
 <!-- PILARES -->
 <section class="section sheet" id="pilares">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head section-head--center">
       <div>
         <span class="eyebrow" data-reveal>Visão profissional</span>
         <h2 class="h-section" data-split>Antes de reconstruir, <span class="serif">é preciso compreender.</span></h2>
@@ -140,14 +140,17 @@
 
 <!-- MÉTODO -->
 <section class="section sheet method" id="metodo">
-  <div class="container method__grid">
+  <div class="container">
+    <div class="section-head section-head--center"><div>
+      <span class="eyebrow" data-reveal>O método LaviBrows®</span>
+      <h2 class="h-section" data-split>Entre o antes e o depois, <span class="serif">existe um processo.</span></h2>
+    </div></div>
+    <div class="method__grid">
     <figure class="method__photo" data-reveal="left" style="margin:0">
       <img src="img/lari-studio.webp" alt="Lari Voltolini em seu estúdio" loading="lazy" width="636" height="1158">
       <figcaption><svg aria-hidden="true"><use href="#i-brow"/></svg>Cada sobrancelha tem o seu tempo. O seu plano é feito sob medida.</figcaption>
     </figure>
     <div>
-      <span class="eyebrow" data-reveal>O método LaviBrows®</span>
-      <h2 class="h-section" data-split>Entre o antes e o depois, <span class="serif">existe um processo.</span></h2>
       <ol class="steps">
         <svg class="steps__thread" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true"><path class="t-bg" d="M28 0C52 120 6 240 28 360S52 600 28 720 10 900 28 1000" pathLength="1"/><path class="t-fg" d="M28 0C52 120 6 240 28 360S52 600 28 720 10 900 28 1000" pathLength="1"/></svg>
         <li class="step" data-reveal><span class="step__dot">01</span><div><h3>Avaliação</h3><p>Anamnese, as perguntas certas e a observação por tricoscopia: entendemos a sua história, o pigmento antigo e o estado dos folículos. É aqui que o plano nasce.</p></div></li>
@@ -156,13 +159,14 @@
         <li class="step" data-reveal><span class="step__dot">04</span><div><h3>Finalização</h3><p>Se fizer sentido, uma nanopigmentação leve harmoniza o desenho e devolve o equilíbrio ao rosto.</p></div></li>
       </ol>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- RESULTADOS -->
 <section class="section sheet" id="resultados">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head section-head--center">
       <div>
         <span class="eyebrow" data-reveal>Resultados</span>
         <h2 class="h-section" data-split>Transformações <span class="serif">reais.</span></h2>
@@ -204,11 +208,14 @@
 
 <!-- SERVIÇOS -->
 <section class="section sheet" id="servicos">
-  <div class="container services">
-    <div>
+  <div class="container">
+    <div class="section-head section-head--center"><div>
       <span class="eyebrow" data-reveal>Serviços</span>
       <h2 class="h-section" data-split>Cuidado completo <span class="serif">para o olhar.</span></h2>
-      <p class="lead" data-reveal style="margin:20px 0 36px">Tratamentos pensados para devolver naturalidade, saúde aos fios e confiança no espelho.</p>
+      <p class="lead" data-reveal>Tratamentos pensados para devolver naturalidade, saúde aos fios e confiança no espelho.</p>
+    </div></div>
+    <div class="services">
+    <div>
       <ul class="svc-list">
         <li class="svc" data-reveal><a href="#agendar"><span class="svc__ico"><svg><use href="#i-laser"/></svg></span><span><b>Remoção de micropigmentação a laser</b><small>Clareia pigmentos antigos com segurança</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
         <li class="svc" data-reveal style="--d:.06s"><a href="#agendar"><span class="svc__ico"><svg><use href="#i-sprout"/></svg></span><span><b>Regeneração de sobrancelhas — Exobrows</b><small>Recuperação dos fios naturais</small></span><svg class="svc__arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -223,6 +230,7 @@
       <a href="#agendar" class="services__badge" aria-label="Agendar avaliação">
         <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-family="Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="currentColor"><textPath href="#circ">AGENDE SUA AVALIAÇÃO · LAVIBROWS® · </textPath></text></svg>
       </a>
+    </div>
     </div>
   </div>
 </section>
@@ -271,15 +279,19 @@
       <p>Leva menos de 1 minuto.</p>
       <div class="field"><input id="f-nome" name="nome" type="text" placeholder=" " autocomplete="name" required><label for="f-nome">Seu nome</label></div>
       <div class="field"><input id="f-whats" name="whatsapp" type="tel" inputmode="tel" placeholder=" " autocomplete="tel" required><label for="f-whats">WhatsApp com DDD</label></div>
-      <div class="field">
-        <select id="f-sit" name="situacao">
-          <option>Quero remover uma micropigmentação antiga</option>
-          <option>Minhas sobrancelhas estão falhadas</option>
-          <option>Quero recuperar meus fios naturais</option>
-          <option>Tenho interesse em outro serviço</option>
-        </select>
-        <label for="f-sit">Qual é a sua situação?</label>
-        <svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>
+      <div class="field field--select" data-select>
+        <input type="hidden" name="situacao" value="Quero remover uma micropigmentação antiga">
+        <button type="button" class="select__btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="sit-label sit-value">
+          <span class="select__label" id="sit-label">Qual é a sua situação?</span>
+          <span class="select__value" id="sit-value">Quero remover uma micropigmentação antiga</span>
+          <svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>
+        </button>
+        <ul class="select__list" role="listbox" tabindex="-1" aria-labelledby="sit-label">
+          <li role="option" id="opt-0" aria-selected="true" data-value="Quero remover uma micropigmentação antiga"><span>Quero remover uma micropigmentação antiga</span><svg aria-hidden="true"><use href="#i-check"/></svg></li>
+          <li role="option" id="opt-1" aria-selected="false" data-value="Minhas sobrancelhas estão falhadas"><span>Minhas sobrancelhas estão falhadas</span><svg aria-hidden="true"><use href="#i-check"/></svg></li>
+          <li role="option" id="opt-2" aria-selected="false" data-value="Quero recuperar meus fios naturais"><span>Quero recuperar meus fios naturais</span><svg aria-hidden="true"><use href="#i-check"/></svg></li>
+          <li role="option" id="opt-3" aria-selected="false" data-value="Tenho interesse em outro serviço"><span>Tenho interesse em outro serviço</span><svg aria-hidden="true"><use href="#i-check"/></svg></li>
+        </ul>
       </div>
       <button type="submit" class="btn btn--wa"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Enviar pelo WhatsApp <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
       <small><svg aria-hidden="true"><use href="#i-lock"/></svg>Seus dados são usados apenas para retornar o seu contato.</small>
@@ -289,16 +301,19 @@
 
 <!-- PARA PROFISSIONAIS -->
 <section class="section sheet pro" id="profissionais">
-  <div class="container pro__grid">
+  <div class="container">
+    <div class="section-head section-head--center"><div>
+      <span class="eyebrow" data-reveal>Para profissionais</span>
+      <h2 class="h-section" data-split>Manual Oficial <span class="serif">LaviBrows®</span></h2>
+      <p class="lead" data-reveal>Para quem trabalha com sobrancelhas e quer ir além da simples aplicação de produtos: entender cada caso, o ciclo dos fios e a reconstrução com mais critério.</p>
+    </div></div>
+    <div class="pro__grid">
     <div class="pro__card" data-reveal="scale">
       <img src="img/lavibrows-original.png" alt="Logo LaviBrows" width="380" height="223" loading="lazy">
       <p class="serif">O segredo da reconstrução</p>
       <span>Manual Oficial · formato digital</span>
     </div>
     <div>
-      <span class="eyebrow" data-reveal>Para profissionais</span>
-      <h2 class="h-section" data-split>Manual Oficial <span class="serif">LaviBrows®</span></h2>
-      <p class="lead" data-reveal style="margin:20px 0 30px">Para quem trabalha com sobrancelhas e quer ir além da simples aplicação de produtos: entender cada caso, o ciclo dos fios e a reconstrução com mais critério.</p>
       <ol class="pro__list">
         <li data-reveal><span class="pro__n">01</span><div><b>Anatomia e ciclo do fio</b><p>A estrutura das sobrancelhas, dos folículos e as fases de crescimento.</p></div></li>
         <li data-reveal style="--d:.08s"><span class="pro__n">02</span><div><b>Por que as sobrancelhas param de crescer?</b><p>Miniaturização, folículos com potencial e áreas cicatrizadas.</p></div></li>
@@ -309,6 +324,7 @@
         <a href="https://metodolavibrowsbr.com/" target="_blank" rel="noopener" class="link-arrow">Conhecer o método <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
       </div>
       <p class="pro__note" data-reveal>Material digital, educativo e complementar, com pagamento seguro pela Hotmart. Não é um curso e não emite certificado; indicado para profissionais que já atuam na área.</p>
+    </div>
     </div>
   </div>
 </section>
@@ -361,23 +377,48 @@
 <!-- FOOTER -->
 <footer class="footer sheet">
   <div class="container">
-    <div class="footer__top">
-      <a href="#topo" class="logo logo--footer" aria-label="LaviBrows por Lari Voltolini — voltar ao topo">
-        <img src="img/lavibrows-original.png" alt="LaviBrows" width="380" height="223" style="filter:brightness(1.9)">
-        <small>por Lari Voltolini · Blumenau, SC</small>
-      </a>
-      <div class="footer__cta">
-        <h3>Pronta para a sua <span class="serif">nova fase?</span></h3>
-        <a href="#agendar" class="btn btn--wa" style="--bg:#F3E7DB;--fg:#1E1612"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Agendar avaliação</a>
+    <div class="footer__cta" data-reveal>
+      <span class="eyebrow">Agende sua avaliação</span>
+      <h3>Pronta para a sua <span class="serif">nova fase?</span></h3>
+      <p>Conte o seu caso para a Lari e descubra o melhor caminho para as suas sobrancelhas.</p>
+      <a href="#agendar" class="btn btn--wa" style="--bg:#F3E7DB;--fg:#1E1612"><span class="wa-dot"><svg><use href="#i-wa"/></svg></span>Agendar avaliação</a>
+    </div>
+
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a href="#topo" class="logo--footer" aria-label="LaviBrows por Lari Voltolini — voltar ao topo"><img src="img/lavibrows-original.png" alt="LaviBrows" width="380" height="223" loading="lazy"></a>
+        <p>Remoção a laser e regeneração de sobrancelhas em Blumenau. Menos pigmento, mais fios naturais.</p>
+        <div class="footer__social">
+          <a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true" style="fill:currentColor"><use href="#i-wa"/></svg></a>
+          <a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Rodapé">
+        <h4>Navegue</h4>
+        <a href="#metodo">O método</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre a Lari</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="footer__col">
+        <h4>Atendimento</h4>
+        <a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener">Fale pelo WhatsApp</a>
+        <a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener">@larivoltolini.exobrows</a>
+        <span>Blumenau, SC</span>
+      </div>
+      <div class="footer__col">
+        <h4>Para profissionais</h4>
+        <a href="https://pay.hotmart.com/Q107332425U" target="_blank" rel="noopener">Manual Oficial LaviBrows®</a>
+        <a href="https://metodolavibrowsbr.com/" target="_blank" rel="noopener">Site do método</a>
       </div>
     </div>
-    <svg class="brow-line brow-line--light" viewBox="0 0 400 22" preserveAspectRatio="none" aria-hidden="true"><path d="M2 19C70 4 190 -1 398 15C200 6 80 9 2 19Z"/></svg>
-    <div class="footer__cols">
-      <div><h4>Contato</h4><a href="https://wa.me/message/IQBUM67ZMDDYM1" target="_blank" rel="noopener"><svg aria-hidden="true" style="fill:currentColor"><use href="#i-wa"/></svg>WhatsApp</a><a href="https://www.instagram.com/larivoltolini.exobrows/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@larivoltolini.exobrows</a><span><svg aria-hidden="true"><use href="#i-pin"/></svg>Blumenau, SC</span></div>
-      <div><h4>Navegue</h4><a href="#metodo">O método</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a></div>
-      <div><h4>Para profissionais</h4><a href="https://pay.hotmart.com/Q107332425U" target="_blank" rel="noopener">Manual Oficial LaviBrows®</a><a href="https://metodolavibrowsbr.com/" target="_blank" rel="noopener">metodolavibrowsbr.com</a></div>
+
+    <svg class="brow-line" viewBox="0 0 400 22" preserveAspectRatio="none" aria-hidden="true"><path d="M2 19C70 4 190 -1 398 15C200 6 80 9 2 19Z"/></svg>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Método LaviBrows® · Larissa Voltolini</span>
+      <a href="#topo" class="to-top">Voltar ao topo <span class="to-top__ico"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></span></a>
     </div>
-    <div class="footer__bottom"><span>© <span id="year">2026</span> Método LaviBrows® · Larissa Voltolini</span><span>Remoção a laser &amp; Regeneração de Sobrancelhas</span></div>
   </div>
 </footer>
 

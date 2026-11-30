@@ -109,10 +109,26 @@
   if (steps) {
     var bar = steps.querySelector('.steps__thread .t-fg');
     var items = steps.querySelectorAll('.step');
+    var thread = steps.querySelector('.steps__thread');
+    var dots = steps.querySelectorAll('.step__dot');
+    var t0 = 0, tLen = 1;
+    var placeThread = function () {
+      var sr = steps.getBoundingClientRect();
+      var a = dots[0].getBoundingClientRect(), b = dots[dots.length - 1].getBoundingClientRect();
+      t0 = a.top + a.height / 2 - sr.top;
+      tLen = Math.max(1, (b.top + b.height / 2) - (a.top + a.height / 2));
+      thread.style.top = t0 + 'px';
+      thread.style.bottom = 'auto';
+      thread.style.height = tLen + 'px';
+    };
+    placeThread();
+    window.addEventListener('resize', placeThread);
+    window.addEventListener('load', placeThread);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeThread);
     var updateSteps = function () {
       var r = steps.getBoundingClientRect();
       var mid = window.innerHeight * 0.6;
-      var p = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      var p = Math.max(0, Math.min(1, (mid - r.top - t0) / tLen));
       bar.style.strokeDashoffset = (1 - p).toFixed(3);
       items.forEach(function (it) {
         it.classList.toggle('is-active', it.getBoundingClientRect().top + 28 < mid);
@@ -187,6 +203,51 @@
   });
   document.querySelectorAll('.field input').forEach(function (i) {
     i.addEventListener('input', function () { i.parentNode.classList.remove('is-error'); });
+  });
+
+  /* ---- Lista de situação ---- */
+  document.querySelectorAll('[data-select]').forEach(function (box) {
+    var btn = box.querySelector('.select__btn');
+    var list = box.querySelector('.select__list');
+    var input = box.querySelector('input[type=hidden]');
+    var value = box.querySelector('.select__value');
+    var opts = Array.prototype.slice.call(list.querySelectorAll('[role=option]'));
+    var active = 0;
+    function setActive(i) {
+      active = (i + opts.length) % opts.length;
+      opts.forEach(function (o, k) { o.classList.toggle('is-active', k === active); });
+      list.setAttribute('aria-activedescendant', opts[active].id);
+    }
+    function open() {
+      box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true');
+      setActive(Math.max(0, opts.findIndex(function (o) { return o.getAttribute('aria-selected') === 'true'; })));
+      list.focus({ preventScroll: true });
+    }
+    function close(focusBtn) {
+      box.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false');
+      if (focusBtn) btn.focus({ preventScroll: true });
+    }
+    function choose(i) {
+      opts.forEach(function (o, k) { o.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
+      input.value = opts[i].getAttribute('data-value');
+      value.textContent = input.value;
+      close(true);
+    }
+    btn.addEventListener('click', function () { box.classList.contains('is-open') ? close(false) : open(); });
+    opts.forEach(function (o, i) {
+      o.addEventListener('click', function () { choose(i); });
+      o.addEventListener('mousemove', function () { setActive(i); });
+    });
+    list.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(active); }
+      else if (e.key === 'Escape' || e.key === 'Tab') { close(e.key === 'Escape'); }
+    });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); }
+    });
+    document.addEventListener('click', function (e) { if (!box.contains(e.target)) close(false); });
   });
 
   /* ---- Ano no rodapé ---- */
