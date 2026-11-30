@@ -13,7 +13,7 @@
     var y = window.scrollY;
     header.classList.toggle('is-scrolled', y > 40);
     header.classList.toggle('is-hidden', y > 600 && y > lastY && !doc.classList.contains('menu-open'));
-    waFloat.classList.toggle('is-visible', y > window.innerHeight * 0.6);
+    if (waFloat) waFloat.classList.toggle('is-visible', y > window.innerHeight * 0.6);
     lastY = y;
   }
   window.addEventListener('scroll', onScroll, { passive: true });
@@ -23,10 +23,10 @@
   var burger = document.querySelector('.burger');
   function setMenu(open) {
     doc.classList.toggle('menu-open', open);
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (burger) burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     document.body.style.overflow = open ? 'hidden' : '';
   }
-  burger.addEventListener('click', function () { setMenu(!doc.classList.contains('menu-open')); });
+  if (burger) burger.addEventListener('click', function () { setMenu(!doc.classList.contains('menu-open')); });
   document.querySelectorAll('.mobile-menu a').forEach(function (a) {
     a.addEventListener('click', function () { setMenu(false); });
   });
@@ -177,7 +177,7 @@
 
   /* ---- Máscara de telefone ---- */
   var tel = document.getElementById('f-whats');
-  tel.addEventListener('input', function () {
+  if (tel) tel.addEventListener('input', function () {
     var d = tel.value.replace(/\D/g, '').slice(0, 11);
     var out = d;
     if (d.length > 2) out = '(' + d.slice(0, 2) + ') ' + d.slice(2);
@@ -190,6 +190,7 @@
   var toast = document.querySelector('.toast');
   var toastTimer;
   function showToast(msg) {
+    if (!toast) return;
     toast.querySelector('span').textContent = msg;
     toast.classList.add('is-on');
     clearTimeout(toastTimer);
@@ -197,7 +198,8 @@
   }
 
   /* ---- Formulário → WhatsApp ---- */
-  document.getElementById('lead-form').addEventListener('submit', function (e) {
+  var leadForm = document.getElementById('lead-form');
+  if (leadForm) leadForm.addEventListener('submit', function (e) {
     e.preventDefault();
     var f = e.target;
     var nome = f.nome.value.trim();
