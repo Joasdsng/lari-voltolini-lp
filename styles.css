@@ -474,5 +474,9 @@ p,li,blockquote,figcaption{text-wrap:pretty}
 .hero__media{background-image:url(img/lari-hero-bg.webp);background-position:right 22%;background-size:cover}
 .hero::after{background:linear-gradient(90deg,rgba(52,34,22,.62) 0%,rgba(52,34,22,.34) 42%,rgba(52,34,22,0) 64%),linear-gradient(0deg,rgba(30,20,14,.5) 0%,rgba(30,20,14,0) 40%)}
 @media (max-width:640px){
-  .hero__media{background-image:url(img/lari-hero-bg-mobile.webp);background-position:65% 12%}
+  .hero{background:#2B1D15}
+  .hero__media{inset:0 0 auto;height:62vh;min-height:420px;background-image:url(img/lari-hero-bg-mobile.webp);background-size:cover;background-position:62% 0;transform:none}
+  .hero::after{background:linear-gradient(180deg,rgba(43,29,21,.25) 0%,rgba(43,29,21,0) 22%,rgba(43,29,21,0) 34%,rgba(43,29,21,.85) 52%,#2B1D15 62%)}
+  .hero .hero__inner{padding-top:calc(min(62vh, 9999px) - 150px)}
+  .hero__tag{display:none}
 }
