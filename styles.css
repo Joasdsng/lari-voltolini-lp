@@ -476,7 +476,9 @@ p,li,blockquote,figcaption{text-wrap:pretty}
 @media (max-width:640px){
   .hero{background:#2B1D15}
   .hero__media{inset:0 0 auto;height:62vh;min-height:420px;background-image:url(img/lari-hero-bg-mobile.webp);background-size:cover;background-position:62% 0;transform:none}
-  .hero::after{background:linear-gradient(180deg,rgba(43,29,21,.25) 0%,rgba(43,29,21,0) 22%,rgba(43,29,21,0) 34%,rgba(43,29,21,.85) 52%,#2B1D15 62%)}
+  .hero::after{background:linear-gradient(180deg,rgba(43,29,21,.3) 0%,rgba(43,29,21,0) 18%)}
+  .hero__media{-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.35) 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.35) 80%,transparent 100%)}
+  .hero h1{text-shadow:0 2px 24px rgba(30,20,14,.45)}
   .hero .hero__inner{padding-top:calc(min(62vh, 9999px) - 150px)}
   .hero__tag{display:none}
 }
